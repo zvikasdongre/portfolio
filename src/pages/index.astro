@@ -3,5 +3,115 @@ import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout>
-    <h1 class="text-5xl font-bold">Hello World!</h1>
+    <main
+        class="max-w-screen-lg mx-auto mt-[max(6rem,20dvh)] flex items-center gap-12"
+    >
+        <div
+            class="max-w-[350px] leading-tight font-medium text-[0.5rem] bg-clip-text text-transparent bg-zinc-3 bg-[url(/gradient.svg)] bg-cover w-fit font-mono stylized-ascii-art"
+        >
+            <pre
+                class="font-mono">
+                       .,,uod8B8bou,,.
+              ..,uod8BBBBBBBBBBBBBBBBRPFT?l!i:.
+         ,=m8BBBBBBBBBBBBBBBRPFT?!||||||||||||||
+         !...:!TVBBBRPFT||||||||||!!^^""'   ||||
+         !.......:!?|||||!!^^""'            ||||
+         !.........||||                     ||||
+         !.........||||  ##                 ||||
+         !.........||||                     ||||
+         !.........||||                     ||||
+         !.........||||                     ||||
+         !.........||||                     ||||
+         `.........||||                    ,||||
+          .;.......||||               _.-!!|||||
+   .,uodWBBBBb.....||||       _.-!!|||||||||!:'
+!YBBBBBBBBBBBBBBb..!|||:..-!!|||||||!iof68BBBBBb....
+!..YBBBBBBBBBBBBBBb!!||||||||!iof68BBBBBBRPFT?!::   `.
+!....YBBBBBBBBBBBBBBbaaitf68BBBBBBRPFT?!:::::::::     `.
+!......YBBBBBBBBBBBBBBBBBBBRPFT?!::::::;:!^"`;:::       `.
+!........YBBBBBBBBBBRPFT?!::::::::::^''...::::::;         iBBbo.
+`..........YBRPFT?!::::::::::::::::::::::::;iof68bo.      WBBBBbo.
+  `..........:::::::::::::::::::::::;iof688888888888b.     `YBBBP^'
+    `........::::::::::::::::;iof688888888888888888888b.     `
+      `......:::::::::;iof688888888888888888888888888888b.
+        `....:::;iof688888888888888888888888888888888899fT!
+          `..::!8888888888888888888888888888888899fT|!^"'
+            `' !!988888888888888888888888899fT|!^"'
+                `!!8888888888888888899fT|!^"'
+                  `!988888888899fT|!^"'
+                    `!9899fT|!^"'
+                      `!^"'
+            </pre>
+        </div>
+        <div class="">
+            <h1 class="text-4xl font-bold leading-normal">
+                Hi, I'm Vikas Dongre
+            </h1>
+            <p class="leading-relaxed font-medium">Full Stack Developer.</p>
+            <br />
+            <p class="text-zinc-2">
+                I make software that is easy to use and reliable. I love working
+                on FOSS projects and tools. <br />
+                I primarily work with PHP on the backend using
+                <a
+                    target="_blank"
+                    rel="noopener noreferer"
+                    href="https://laravel.com"
+                >
+                    Laravel
+                </a> and
+                <a
+                    target="_blank"
+                    rel="noopener noreferer"
+                    href="https://svelte.dev"
+                >
+                    Svelte
+                </a> or
+                <a
+                    target="_blank"
+                    rel="noopener noreferer"
+                    href="https://react.dev"
+                >
+                    React
+                </a> on the frontend. I'm also planning to learn systems programming
+                languages such as Rust and Go.
+            </p>
+
+            <div class="uppercase font-mono text-indigo-400 mt-6 space-x-lg">
+                <a
+                    href="https://github.com/zvikasdongre/"
+                    target="_blank"
+                    rel="noopener"
+                    class="border-b-2 border-transparent hover:border-current transition"
+                    >Github</a
+                >
+                <a
+                    href="https://www.linkedin.com/in/zvikasdongre"
+                    target="_blank"
+                    rel="noopener"
+                    class="border-b-2 border-transparent hover:border-current transition"
+                    >LinkedIn</a
+                >
+                <a
+                    href="mailto:zvikasdongre@gmail.com"
+                    target="_blank"
+                    rel="noopener"
+                    class="border-b-2 border-transparent hover:border-current transition"
+                    >Email</a
+                >
+            </div>
+        </div>
+    </main>
 </Layout>
+
+<style>
+    .stylized-ascii-art {
+        background-color: #b499ff;
+        background-image: radial-gradient(
+                at 0% 0%,
+                hsla(325, 84%, 74%, 1) 0px,
+                transparent 50%
+            ),
+            linear-gradient(45deg, rgb(126, 41, 255), rgb(255, 55, 135));
+    }
+</style>
